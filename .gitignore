@@ -1,0 +1,17 @@
+# Arquivos temporarios de documentos e apresentacoes
+~$*.pptx
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Arquivos compactados locais
+*.zip
+
+# IDEs e editores
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store

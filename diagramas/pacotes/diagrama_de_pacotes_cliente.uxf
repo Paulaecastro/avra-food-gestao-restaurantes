@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>40</x>
+      <y>30</y>
+      <w>860</w>
+      <h>620</h>
+    </coordinates>
+    <panel_attributes>Sistema AvraFood - Módulo Cliente (CRUD)
+--
+bg=none</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>70</x>
+      <y>90</y>
+      <w>360</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>view
+--
+bg=none</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>90</x>
+      <y>130</y>
+      <w>320</w>
+      <h>150</h>
+    </coordinates>
+    <panel_attributes>frmCliente
+--
+- txtNome: String
+- txtTelefone: String
+- chkTermosLGPD: boolean
+--
++ btnSalvar_Click()
++ btnInativar_Click()
++ btnBuscar_Click()
++ exibirMensagemSucesso()
++ exibirErro(msg: String)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>470</x>
+      <y>90</y>
+      <w>400</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>controller
+--
+bg=none</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>490</x>
+      <y>130</y>
+      <w>360</w>
+      <h>150</h>
+    </coordinates>
+    <panel_attributes>ClienteController
+--
+--
++ cadastrarCliente(c: Cliente): boolean
++ atualizarCliente(c: Cliente): boolean
++ inativarCliente(id: int): boolean
++ buscarClientePorTelefone(tel: String): Cliente
++ validarDadosObrigatorios(c: Cliente): boolean</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>70</x>
+      <y>330</y>
+      <w>800</w>
+      <h>290</h>
+    </coordinates>
+    <panel_attributes>model
+--
+bg=none</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>90</x>
+      <y>380</y>
+      <w>210</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>Conexao
+--
+- statusConexao: boolean
+- urlBanco: String
+--
++ abrirConexao()
++ fecharConexao()
++ getConexao(): Connection
++ executarSQL(sql: String)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>320</x>
+      <y>380</y>
+      <w>240</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>Cliente
+--
+- idCliente: int
+- nome: String
+- telefone: String
+- aceitouTermosLGPD: boolean
+- status: String
+--
++ getIdCliente(): int
++ getNome(): String
++ getTelefone(): String
++ getStatus(): String
++ setStatus(status: String)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>580</x>
+      <y>380</y>
+      <w>270</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>ClienteDAO
+--
+--
++ inserir(c: Cliente): boolean
++ atualizar(c: Cliente): boolean
++ inativar(id: int): boolean
++ buscarPorTelefone(tel: String): Cliente
++ verificarDuplicidade(tel: String): boolean</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
